@@ -1,0 +1,44 @@
+{
+  "version": "1.1.3",
+  "from_version": "1.1.2",
+  "assets": {
+    "FungiQ.CPU-1.1.3-cpu-full.nupkg": {
+      "sha256": "54cffcb699a1552284cde2d98be3b138cbaded2a4f3961745f44e5d7614edd78",
+      "size": 328429214
+    },
+    "FungiQ.CPU-1.1.3-cpu-delta.nupkg": {
+      "sha256": "2d6877c42a9f57b6eba119f3ebffbeb0319774098077655d62c1192e94bc8d29",
+      "size": 2294722
+    },
+    "FungiQ.CPU-cpu-Setup.exe": {
+      "sha256": "225885e0c3bb44b4bfb77974b4ff4f05f18e09492164fffa9803bb9363604c82",
+      "size": 333056670
+    },
+    "FungiQ.GPU-1.1.3-gpu-full.nupkg": {
+      "sha256": "8909d33cb9b5a470dc8dd8e59ee1397db39d325f1f7e041ef3dbb7a0c365126f",
+      "size": 2138473789
+    },
+    "FungiQ.GPU-1.1.3-gpu-delta.nupkg": {
+      "sha256": "d9b5da10df1a87a52514189b0f6685c3b4ec4adb23236f676875c112f15d51fc",
+      "size": 2313488
+    },
+    "FungiQ.GPU-gpu-Setup.exe": {
+      "sha256": "8884231820b936934b9603996de8b589853b57dcab1a4d686bccc1145544db5b",
+      "size": 2143101245
+    },
+    "FungiQ-1.1.3-OnlineSetup.exe": {
+      "sha256": "742e80214e065d09fdeacb5b5367b0f4a4955d1c6eb1fd5223977fc2e5eb8cbb",
+      "size": 2206513
+    }
+  },
+  "base_assets": {
+    "FungiQ.CPU-1.1.2-cpu-full.nupkg": {
+      "sha256": "07c23e58d5cd52416a4fddeb985c4048f9ce07f504588a66242b43b130c4f587",
+      "size": 328318652
+    },
+    "FungiQ.GPU-1.1.2-gpu-full.nupkg": {
+      "sha256": "da256d12292ec44869381b6a4be9cea3eba1c5c82ddd9c6ae1ad0c9a3ac560c2",
+      "size": 2138364395
+    }
+  }
+}
